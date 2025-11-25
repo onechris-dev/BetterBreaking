@@ -1,0 +1,6 @@
+id: betterbreaking
+name: BetterBreaking
+main: dev.onechris.extension.betterbreaking.BetterBreaking
+api: 2.9.0
+version: 1.0.0
+authors: ["onechris"]
