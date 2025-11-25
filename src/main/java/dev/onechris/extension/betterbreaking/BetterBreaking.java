@@ -14,7 +14,7 @@ public class BetterBreaking implements Extension {
 
     @Subscribe
     public void onCustomBlocks(GeyserDefineCustomBlocksEvent event) {
-        // Create custom block data: Obsidian, Crying Obsidian, Ancient Debris
+        // Create custom block data: Obsidian, Crying Obsidian
         CustomBlockData obsidian = CustomBlockData.builder()
                 .name("vanilla_obsidian")
                 .includedInCreativeInventory(false)
